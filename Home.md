@@ -15,3 +15,8 @@ This aspect makes heavy use of the following python libraries:
 * Networkx (network analysis)
 * Natural language toolkit (what it sounds like)
 
+## Project components
+### Network analysis of patient-condition tuples
+### Sentiment analysis
+### Gender-pain-language dynamics
+### Pain descriptions
